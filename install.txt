@@ -1,0 +1,53 @@
+1) npm create vite@latest chat_socket -- --template react
+
+2) npm run dev -- --host 0.0.0.0 --port 5173
+
+3) npm install axios pusher-js laravel-echo
+
+4)
+не работате
+//npm install -D tailwindcss postcss autoprefixer
+//npx tailwindcss init -p
+
+npm install -D tailwindcss@^3 postcss@^8 autoprefixer@^10
+----------
+в src/index.css
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+----------
+в src/main.jsx
+
+import './index.css'
+----------
+в postcss.config.js
+
+// postcss.config.js
+export default {
+    plugins: {
+        tailwindcss: {},
+        autoprefixer: {},
+    },
+}
+----------
+в tailwind.config.js
+
+// tailwind.config.js
+/** @type {import('tailwindcss').Config} */
+export default {
+    content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx}",
+    ],
+    theme: {
+        extend: {},
+    },
+    plugins: [],
+}
+----------
+----------
+----------
+
+
+
